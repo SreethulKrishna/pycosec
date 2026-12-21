@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ksreethul.github.io/pycosec/sitemap.xml
+Sitemap: https://sreethulkrishna.github.io/pycosec/sitemap.xml
